@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="aegntic-outcomes — Universal Aegntic End-to-End Outcome Workflows and Paired Results Evaluator (MCP + CLI)" width="100%" />
+</p>
+
 # Aegntic Universal End-to-End Outcome Workflows
 
 Model-agnostic and harness-agnostic execution framework for 5 end-to-end outcome workflows and a paired statistical evaluator.
